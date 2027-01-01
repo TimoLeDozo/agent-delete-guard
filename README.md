@@ -1,4 +1,4 @@
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/banniere-sombre.svg"><img src="assets/banniere-clair.svg" alt="delete guard. Refuses a deletion before the agent runs it." width="100%"></picture>
+<img src="assets/banniere.png" alt="delete guard. Refuses a deletion before the agent runs it." width="100%">
 
 # agent-delete-guard
 
